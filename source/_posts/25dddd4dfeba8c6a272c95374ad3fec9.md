@@ -174,7 +174,7 @@ translated: true
 <br/>
 <br/>
 <br/>
-Nanani-ji Live #1<br/>
+22/7 Live #1<br/>
 <br/>
 <br/>
 非常感谢大家~~💓💓<br/>
@@ -270,14 +270,14 @@ Nanani-ji Live #1<br/>
 <br/>
 <br/>
 <br/>
-Ainacchi~~💓💓💓💓💓💓💓<br/>
+あいなっち~~💓💓💓💓💓💓💓<br/>
 <div class="nananiji-img-placeholder"></div><br/>
 <br/>
 <br/>
 <br/>
 <br/>
 <br/>
-好想在第一排看 Nacchi 的个人环节呀~~😍<br/>
+好想在第一排看 なっち 的个人环节呀~~😍<br/>
 <br/>
 <br/>
 <br/>
@@ -290,14 +290,14 @@ Ainacchi~~💓💓💓💓💓💓💓<br/>
 <br/>
 <br/>
 <br/>
-绝对不能错过 Nacchi 的个人环节哦~~❣️<br/>
+绝对不能错过 なっち 的个人环节哦~~❣️<br/>
 <br/>
 <br/>
 <br/>
 <br/>
 <br/>
 <br/>
-为了让 Nanani-ji Live 成为大家每个月的期待，我会加油努力哒（Ganbari-Muscle）💪🏻<br/>
+为了让 22/7 Live 成为大家每个月的期待，我会加油努力哒（Ganbari-Muscle）💪🏻<br/>
 <br/>
 <br/>
 <br/>

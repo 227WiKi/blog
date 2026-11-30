@@ -95,10 +95,10 @@ translated: true
 <div class="blog_detail__main">
 <br/>
 初次见面<br/>
-我是 22/7 的新成员望月Rino。<br/>
+我是 22/7 的新成员望月りの。<br/>
 <br/>
 <br/>
-元气!!笑容!!Rinochi!!✨<br/>
+元气!!笑容!!りのち!!✨<br/>
 <br/>
 大家能跟我一起互动，真的好开心呀(*´艸`)<br/>
 <br/>
@@ -162,7 +162,7 @@ translated: true
 <br/>
 <br/>
 <br/>
-望月Rino
+望月りの
 </div>
 {% endraw %}
     </div>
