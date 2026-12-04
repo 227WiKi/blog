@@ -6,14 +6,14 @@ categories:
 - 成员博客
 - 白沢かなえ
 description: ちょりす〜〜〜髪切りました〜〜〜と言ってもほとんど変わらず…少し髪色が暗くなったかな？？？これで個握に備えますっ🌷ちょうど...
-cover: https://res.227wiki.eu.org/archive/blog/kanae/f71ba0bd773e81b12d8c55715e5ff.png 
+cover: https://blog-res.227wiki.eu.org/kanae/f71ba0bd773e81b12d8c55715e5ff.png 
 translated: true
 ---
 <div class="article-content-container">
     <div class="article-original-jp">
 ちょりす〜〜〜
 
-![](https://res.227wiki.eu.org/archive/blog/kanae/f71ba0bd773e81b12d8c55715e5ff.png)
+![](https://blog-res.227wiki.eu.org/kanae/f71ba0bd773e81b12d8c55715e5ff.png)
 
 
 髪切りました〜〜〜
@@ -79,7 +79,7 @@ UNIQLO×ジャンプ50周年
 
 買ったにょら〜〜〜★
 
-![](https://res.227wiki.eu.org/archive/blog/kanae/f71ba0bd773e81b12d8c55715e5ff-01.jpg)
+![](https://blog-res.227wiki.eu.org/kanae/f71ba0bd773e81b12d8c55715e5ff-01.jpg)
 
 
 
@@ -113,7 +113,7 @@ UNIQLO×ジャンプ50周年
 絡まれた
 
 
-![](https://res.227wiki.eu.org/archive/blog/kanae/f71ba0bd773e81b12d8c55715e5ff-02.jpg)
+![](https://blog-res.227wiki.eu.org/kanae/f71ba0bd773e81b12d8c55715e5ff-02.jpg)
 
 
 このポーズである
@@ -137,7 +137,7 @@ UNIQLO×ジャンプ50周年
 
 おっと間違えた
 
-![](https://res.227wiki.eu.org/archive/blog/kanae/f71ba0bd773e81b12d8c55715e5ff-03.jpg)
+![](https://blog-res.227wiki.eu.org/kanae/f71ba0bd773e81b12d8c55715e5ff-03.jpg)
 
 
 

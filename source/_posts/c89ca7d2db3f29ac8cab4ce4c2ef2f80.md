@@ -6,13 +6,13 @@ categories:
 - 成员博客
 - 天城サリー
 description: あいなっち！！HAPPY BIRTHDAY!!! ❤️💗㊗️🍩もう始めてのあいなっちの誕生日から一年か〜 早いな〜いつも笑顔で優しいあいなっちが大好きです！本当にあいなっちはサリーが尊敬する努力家だよ！去年色々なレッス...
-cover: https://res.227wiki.eu.org/archive/blog/sally/mobBqEtK0.jpg 
+cover: https://blog-res.227wiki.eu.org/sally/mobBqEtK0.jpg 
 translated: true
 ---
 <div class="article-content-container">
     <div class="article-original-jp">
-![](https://res.227wiki.eu.org/archive/blog/sally/mobBqEtK0.jpg)
-![](https://res.227wiki.eu.org/archive/blog/sally/mobdy9NzL.jpg)
+![](https://blog-res.227wiki.eu.org/sally/mobBqEtK0.jpg)
+![](https://blog-res.227wiki.eu.org/sally/mobdy9NzL.jpg)
 
 
 

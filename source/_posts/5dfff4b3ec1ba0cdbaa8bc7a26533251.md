@@ -6,7 +6,7 @@ categories:
 - 成员博客
 - 西條和
 description: 電車の中響く着信音。立ってる人、座ってる人その車両にいる人それぞれが自分のかな、...
-cover: https://res.227wiki.eu.org/archive/blog/nagomi/6e92e2c9ed876277b43e607ed4977.jpg 
+cover: https://blog-res.227wiki.eu.org/nagomi/6e92e2c9ed876277b43e607ed4977.jpg 
 translated: true
 ---
 <div class="article-content-container">
@@ -127,7 +127,7 @@ translated: true
 <br/>
 <br/>
 <br/>
-<img src="https://res.227wiki.eu.org/archive/blog/nagomi/6e92e2c9ed876277b43e607ed4977.jpg"><br/>
+<img src="https://blog-res.227wiki.eu.org/nagomi/6e92e2c9ed876277b43e607ed4977.jpg"><br/>
 <br/>
 <br/>
 <br/>
